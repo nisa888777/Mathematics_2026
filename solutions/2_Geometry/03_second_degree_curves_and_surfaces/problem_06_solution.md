@@ -67,7 +67,7 @@ $$
 b^2 = 4 \implies b = \sqrt{4} = 2
 $$
 
-*(Note: Since $a = 3 > b = 2$, the major axis is horizontal along the line $y = -1$.)*
+> **Orientation note:** Since $a = 3 > b = 2$, the major axis is horizontal along the line $y = -1$.
 
 ---
 
