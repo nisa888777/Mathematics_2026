@@ -40,8 +40,8 @@ $$\frac{(x - 1)^2}{9} + \frac{(y + 2)^2}{4} = 1$$
   * Along $y$: $b^2 = 4 \implies b = 2$ (minor semiaxis).
 * **Major and minor axes:** Because $a = 3 > b = 2$, the major axis is **horizontal** along the line $y = -2$ (length $2a = 6$), and the minor axis is **vertical** along the line $x = 1$ (length $2b = 4$).
 * **Vertices and co-vertices:**
-  * Major vertices (at distance $a = 3$ left and right of $(1, -2)$): $(4, -2)$ and $(-2, -2)$.
-  * Minor co-vertices (at distance $b = 2$ up and down from $(1, -2)$): $(1, 0)$ and $(1, -4)$.
+  * Major vertices (at distance $a = 3$ left and right of `(1, -2)`): $(4, -2)$ and $(-2, -2)$.
+  * Minor co-vertices (at distance $b = 2$ up and down from `(1, -2)`): $(1, 0)$ and $(1, -4)$.
 
 #### C. Qualitative Sketch of the Shifted Ellipse
 
@@ -74,11 +74,11 @@ $$4x^2 + y^2 = c^2$$
 
 $$\frac{x^2}{\left(\frac{\vert{}c\vert{}}{2}\right)^2} + \frac{y^2}{c^2} = 1$$
 
-    Each slice at height $z = c$ is an **ellipse** centered at $(0, 0, c)$ with semiaxes:
+  Each slice at height $z = c$ is an **ellipse** centered at $(0, 0, c)$ with semiaxes:
 
 $$a(c) = \frac{\vert{}c\vert{}}{2} \quad (\text{along } x), \qquad b(c) = \vert{}c\vert{} \quad (\text{along } y)$$
 
-    **Scale difference:** Since $b(c) = 2a(c)$, every elliptical cross-section has **twice the semiaxis along $y$ as along $x$** (elongated along the $y$-direction, with aspect ratio $2 : 1$ in $y$ vs. $x$). Both semiaxes grow linearly with $\vert{}c\vert{}$.
+  **Scale difference:** Since $b(c) = 2a(c)$, every elliptical cross-section has **twice the semiaxis along $y$ as along $x$** (elongated along the $y$-direction, with aspect ratio $2 : 1$ in $y$ vs. $x$). Both semiaxes grow linearly with $\vert{}c\vert{}$.
 
 * **Vertical cross-section $x = 0$ ($yz$-plane):**
   Substitute $x = 0$:
