@@ -35,7 +35,7 @@ Substitute $x = 3$ into $y^2 = 12x$:
 
 $$y^2 = 12(3) = 36 \implies y = \pm\sqrt{36} = \pm 6$$
 
-This yields two symmetric points on the parabola (which are also the endpoints of the latus rectum through the focus $F = (3, 0)$):
+This yields two symmetric points on the parabola, which are also the endpoints of the latus rectum passing through the focus $F = (3, 0)$:
 
 * **Upper point:** $P_1 = (3, 6)$
 * **Lower point:** $P_2 = (3, -6)$
