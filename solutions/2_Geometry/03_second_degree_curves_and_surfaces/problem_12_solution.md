@@ -18,7 +18,7 @@ $$
 z = x^2 + y^2
 $$
 
-*(More generally, any equation of the form $z = k(x^2 + y^2)$ with $k > 0$ satisfies all three properties; setting $k = 1$ gives the simplest standard form.)*
+> **Generalization note:** Any equation of the form $z = k(x^2 + y^2)$ with $k > 0$ satisfies all three properties, and setting $k = 1$ gives the simplest standard form.
 
 ---
 
