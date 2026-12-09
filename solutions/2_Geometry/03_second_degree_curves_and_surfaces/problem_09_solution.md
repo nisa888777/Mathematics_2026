@@ -50,7 +50,7 @@ $$
 $$
 
 * **Shape:** In the $xy$-plane ($z = 0$), this is an **ellipse centered at $(0, 0, 0)$**.
-* **Dimensions:** Horizontal semiaxis $a_0 = 3$ (along the $x$-axis, intercepts at $(\pm 3, 0, 0)$) and vertical semiaxis $b_0 = 2$ (along the $y$-axis, intercepts at $(0, \pm 2, 0)$).
+* **Dimensions:** Horizontal semiaxis $a_0 = 3$ along the $x$-axis with intercepts at $(3, 0, 0)$ and $(-3, 0, 0)$, and vertical semiaxis $b_0 = 2$ along the $y$-axis with intercepts at $(0, 2, 0)$ and $(0, -2, 0)$.
 * **Role in the ellipsoid:** Because $z = 0$ passes right through the center, it gives the **largest** horizontal elliptical cross-section of the ellipsoid.
 
 ---
