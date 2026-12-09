@@ -21,7 +21,7 @@ To find the $x$-intercepts (the vertices of the hyperbola), set $y = 0$:
 $$\frac{x^2}{16} - \frac{0^2}{9} = 1 \implies \frac{x^2}{16} = 1 \implies x^2 = 16 \implies x = \pm 4$$
 
 * **$x$-intercepts (vertices):** **$(4, 0)$** and **$(-4, 0)$**.
-* *(Note: Setting $x = 0$ gives $-\frac{y^2}{9} = 1$, which has no real solution, so the curve does not intersect the $y$-axis and has two separate branches in the regions $x \le -4$ and $x \ge 4$.)*
+* **$y$-intercept check:** Setting $x = 0$ gives $-\frac{y^2}{9} = 1$, which has no real solution, so the curve does not intersect the $y$-axis and consists of two separate branches in the regions $x \le -4$ and $x \ge 4$.
 
 ---
 
