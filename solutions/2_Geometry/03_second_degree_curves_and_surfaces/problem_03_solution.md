@@ -54,7 +54,7 @@ $$
 
 The $y$-intercepts are **$(0, 3)$** and **$(0, -3)$**.
 
-*(Optional geometric note: the foci lie on the major axis at $(\pm c, 0)$ where $c = \sqrt{a^2 - b^2} = \sqrt{25 - 9} = 4$.)*
+> **Geometric note:** The foci lie on the major axis at $F_1 = (-4, 0)$ and $F_2 = (4, 0)$, since $c = \sqrt{a^2 - b^2} = \sqrt{25 - 9} = 4$.
 
 ---
 
