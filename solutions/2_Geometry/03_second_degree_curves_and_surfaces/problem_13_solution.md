@@ -84,5 +84,5 @@ $$r(c) = \sqrt{25 - c^2}$$
 
 ## Conclusion
 
-* **Intersection with $z = 3$:** The curve is the circle $x^2 + y^2 = 16$ (in the plane $z = 3$, centered at $(0, 0, 3)$) with radius **$r = 4$**.
+* **Intersection with $z = 3$:** The curve is the circle $x^2 + y^2 = 16$ in the plane $z = 3$ (centered at $(0, 0, 3)$) with radius **$r = 4$**.
 * **Dependence on $c$ for $z = c$:** For **$|c| < 5$**, the intersection is a circle $x^2 + y^2 = 25 - c^2$ of radius **$r(c) = \sqrt{25 - c^2}$** (largest at $c = 0$ with $r = 5$); for **$|c| = 5$**, it reduces to a **single tangent point** $(0, 0, \pm 5)$ with radius $0$; and for **$|c| > 5$**, the intersection is **empty** ($\varnothing$).
