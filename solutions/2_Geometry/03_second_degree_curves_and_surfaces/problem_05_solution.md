@@ -43,7 +43,7 @@ $$\frac{y^2}{9} = \frac{x^2}{16} - 1 = \frac{x^2}{16}\left(1 - \frac{16}{x^2}\ri
 
 $$y = \pm\frac{3}{4}\vert{}x\vert{}\sqrt{1 - \frac{16}{x^2}}$$
 
-As $\vert{}x\vert{} \to \infty$ (far from the center $(0, 0)$):
+As $\vert{}x\vert{} \to \infty$ (far from the center `(0, 0)`):
 1. The ratio $\frac{16}{x^2} \to 0$, so $\sqrt{1 - \frac{16}{x^2}} \to 1$.
 2. Even more precisely, taking the difference between the curve and the line $y = \pm\frac{3}{4}x$ in the first quadrant ($x \ge 4$, $y \ge 0$):
 
@@ -73,7 +73,7 @@ Thus, the vertical distance between the hyperbola branches and the straight line
            /         /     |     \         \
 ```
 
-*(Note: The straight diagonal lines `\` and `/` meeting at `(0, 0)` are the asymptotes $y = \pm\frac{3}{4}x$, while the two outer curved arcs `.' | '.` passing through the vertices `(-4, 0)` and `(4, 0)` in $x \le -4$ and $x \ge 4$ are the hyperbola branches bending outward toward those asymptotes.)*
+> **Sketch guide:** The straight diagonal lines `\` and `/` meeting at `(0, 0)` are the asymptotes $y = \pm\frac{3}{4}x$, while the two outer curved arcs passing through the vertices `(-4, 0)` and `(4, 0)` in $x \le -4$ and $x \ge 4$ are the hyperbola branches bending outward toward those asymptotes.
 
 ---
 
