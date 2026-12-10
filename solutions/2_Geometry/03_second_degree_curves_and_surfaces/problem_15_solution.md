@@ -101,19 +101,18 @@ Because horizontal slices $z = c$ ($c \neq 0$) are **ellipses** with semiaxes pr
 #### C. Qualitative Sketches of the Surface
 
 ```text
-   In yz-plane (x = 0, y-semiaxis = |c|)     In xz-plane (y = 0, x-semiaxis = |c|/2)
-                   z                                            z
-                   ^                                            ^
-    at z = c != 0: |  \               /                         |   \         /
-    y-span = 2|c| |   \             /  at z = c != 0:          |    \       /
-                   |    \           /   x-span = |c| (half of y)|     \     /
-   ----------------+-----\---------/----> y     ----------------+------\---/----> x
-                   |      \       /                             |       \ /
-                   |       \     /                              |        X
-                   |        \   /                               |       / \
-                   |         \ /                                |      /   \
-                   |          X                                 |     /     \
-                   |         / \                                |    /       \
+  yz-plane (x = 0, b(c) = |c|)             xz-plane (y = 0, a(c) = |c|/2)
+                 z                                        z
+                 ^                                        ^
+   y-span = 2|c| |  \            /                        |  \        /
+   at z = c != 0 |   \          /    x-span = |c|        |   \      /
+                 |    \        /     at z = c != 0       |    \    /
+  ---------------+-----\------/---> y     ---------------+-----\--/---> x
+                 |      \    /                           |      \/
+                 |       \  /                            |      /\
+                 |        \/                             |     /  \
+                 |        /\                             |    /    \
+                 |       /  \                            |   /      \
 ```
 
 > **Cross-section scale note:** At a fixed height $z = c \neq 0$, the cross-section is an ellipse with $y$-semiaxis $b(c) = |c|$ and $x$-semiaxis $a(c) = \frac{|c|}{2}$, so $b(c) = 2a(c)$ (the $y$-semiaxis is twice the $x$-semiaxis).
@@ -123,4 +122,4 @@ Because horizontal slices $z = c$ ($c \neq 0$) are **ellipses** with semiaxes pr
 ## Conclusion
 
 * **First equation ($4x^2 + 9y^2 - 8x + 36y + 4 = 0$):** Canonical form is $\frac{(x - 1)^2}{9} + \frac{(y + 2)^2}{4} = 1$, an ellipse centered at $(1, -2)$ with semiaxes $a = 3$ (horizontal) and $b = 2$ (vertical), vertices at $(4, -2)$ and $(-2, -2)$, and co-vertices at $(1, 0)$ and $(1, -4)$, with the $x$-axis tangent to the top vertex $(1, 0)$.
-* **Second equation ($4x^2 + y^2 = z^2$):** Horizontal slices $z = c$ ($c \neq 0$) are ellipses $\frac{x^2}{(|c|/2)^2} + \frac{y^2}{c^2} = 1$ where the $y$-semiaxis is always twice the $x$-semiaxis ($b(c) = 2a(c)$), shrinking to a point at $z = 0$, while $x = 0$ gives $y = \pm z$ and $y = 0$ gives $z = \pm 2x$; this identifies an **elliptic double cone** centered on the $z$-axis with vertex at $(0, 0, 0)$.
+* **Second equation ($4x^2 + y^2 = z^2$):** Horizontal slices $z = c$ ($c \neq 0$) are ellipses $\frac{x^2}{(|c|/2)^2} + \frac{y^2}{c^2} = 1$ where the $y$-semiaxis is always twice the $x$-semiaxis with $b(c) = 2a(c)$, shrinking to a point at $z = 0$, while $x = 0$ gives $y = \pm z$ and $y = 0$ gives $z = \pm 2x$; this identifies an **elliptic double cone** centered on the $z$-axis with vertex at $(0, 0, 0)$.
