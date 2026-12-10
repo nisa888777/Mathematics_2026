@@ -1,80 +1,68 @@
-# Exercise 10. Columns of a Matrix Product
+# Exercise 10. A Polynomial Through Three Points
 
 ## Question
-
-Given
-
-$$
-A = \begin{pmatrix} 1 & 2 & 0 \\\ 0 & 1 & 1 \end{pmatrix}, \qquad B = \begin{pmatrix} 1 & 2 \\\ -1 & 0 \\\ 3 & 1 \end{pmatrix}.
-$$
-
-Denote the columns of $B$ by $b_1, b_2$.
-
-1. Compute $Ab_1$ and $Ab_2$.
-2. Compute the matrix $AB$.
-3. Compare the results and explain why the columns of $AB$ are exactly the vectors $Ab_1$ and $Ab_2$.
-
----
+Find a polynomial $p(x) = ax^2 + bx + c$ whose graph passes through $(0, 1)$, $(1, 3)$, and $(2, 9)$. Reduce the problem to a system of equations and check the result by substituting all three points.
 
 ## Solution
 
-The columns of the $3 \times 2$ matrix $B$ are:
+### 1. Reducing to a System of Equations
+Substitute each given point $(x, p(x))$ into $p(x) = ax^2 + bx + c$:
 
-$$
-b_1 = \begin{pmatrix} 1 \\\ -1 \\\ 3 \end{pmatrix}, \qquad b_2 = \begin{pmatrix} 2 \\\ 0 \\\ 1 \end{pmatrix}
-$$
+* For $(0, 1)$:
+  $$a(0)^2 + b(0) + c = 1 \implies c = 1$$
 
----
+* For $(1, 3)$:
+  $$a(1)^2 + b(1) + c = 3 \implies a + b + c = 3$$
 
-### 1. Compute $Ab_1$ and $Ab_2$
+* For $(2, 9)$:
+  $$a(2)^2 + b(2) + c = 9 \implies 4a + 2b + c = 9$$
 
-* **Compute $Ab_1$:**
+This reduces the problem to the following system of linear equations:
 
-$$
-Ab_1 = \begin{pmatrix} 1 & 2 & 0 \\\ 0 & 1 & 1 \end{pmatrix} \begin{pmatrix} 1 \\\ -1 \\\ 3 \end{pmatrix} = \begin{pmatrix} 1(1) + 2(-1) + 0(3) \\\ 0(1) + 1(-1) + 1(3) \end{pmatrix} = \begin{pmatrix} 1 - 2 + 0 \\\ 0 - 1 + 3 \end{pmatrix} = \begin{pmatrix} -1 \\\ 2 \end{pmatrix}
-$$
-
-* **Compute $Ab_2$:**
-
-$$
-Ab_2 = \begin{pmatrix} 1 & 2 & 0 \\\ 0 & 1 & 1 \end{pmatrix} \begin{pmatrix} 2 \\\ 0 \\\ 1 \end{pmatrix} = \begin{pmatrix} 1(2) + 2(0) + 0(1) \\\ 0(2) + 1(0) + 1(1) \end{pmatrix} = \begin{pmatrix} 2 + 0 + 0 \\\ 0 + 0 + 1 \end{pmatrix} = \begin{pmatrix} 2 \\\ 1 \end{pmatrix}
-$$
+$$\begin{cases}
+c = 1 \\
+a + b + c = 3 \\
+4a + 2b + c = 9
+\end{cases}$$
 
 ---
 
-### 2. Compute the Matrix $AB$
+### 2. Solving the System
 
-Since $A$ is $2 \times 3$ and $B$ is $3 \times 2$, their product $AB$ is a $2 \times 2$ matrix whose $(i, j)$-entry is the dot product of Row $i$ of $A$ and Column $j$ of $B$:
+Substitute $c = 1$ into the second and third equations:
 
-$$
-AB = \begin{pmatrix} 1 & 2 & 0 \\\ 0 & 1 & 1 \end{pmatrix} \begin{pmatrix} 1 & 2 \\\ -1 & 0 \\\ 3 & 1 \end{pmatrix} = \begin{pmatrix} 1(1) + 2(-1) + 0(3) & 1(2) + 2(0) + 0(1) \\\ 0(1) + 1(-1) + 1(3) & 0(2) + 1(0) + 1(1) \end{pmatrix} = \begin{pmatrix} -1 & 2 \\\ 2 & 1 \end{pmatrix}
-$$
+* From the second equation:
+  $$a + b + 1 = 3 \implies a + b = 2 \quad \text{(Equation 1)}$$
+
+* From the third equation:
+  $$4a + 2b + 1 = 9 \implies 4a + 2b = 8$$
+  Dividing both sides by $2$ gives:
+  $$2a + b = 4 \quad \text{(Equation 2)}$$
+
+Subtract Equation 1 from Equation 2:
+
+$$(2a + b) - (a + b) = 4 - 2 \implies a = 2$$
+
+Substitute $a = 2$ back into Equation 1:
+
+$$2 + b = 2 \implies b = 0$$
+
+Thus, the coefficients are:
+
+$$a = 2, \qquad b = 0, \qquad c = 1$$
 
 ---
 
-### 3. Comparison and Explanation
+### 3. Polynomial and Verification
 
-* **Comparison:** Comparing the results from Parts 1 and 2 shows that the first column of $AB$ equals $Ab_1$ and the second column of $AB$ equals $Ab_2$:
+Substituting $a = 2$, $b = 0$, and $c = 1$ into $p(x) = ax^2 + bx + c$ gives:
 
-$$
-AB = \begin{pmatrix} -1 & 2 \\\ 2 & 1 \end{pmatrix} = \begin{pmatrix} Ab_1 & Ab_2 \end{pmatrix}
-$$
+$$p(x) = 2x^2 + 1$$
 
-* **Explanation:** By the definition of matrix multiplication, the $(i, j)$-th entry of $AB$ is computed using only the $i$-th row of $A$ and the $j$-th column $b_j$ of $B$. Collecting all entries in the $j$-th column of $AB$ (for $i = 1, \dots, m$) performs the exact same row-by-column dot products as multiplying the entire matrix $A$ by the single column vector $b_j$. Consequently, matrix multiplication acts column-by-column on the right factor:
+**Check by substituting all three points:**
+* At $x = 0$: $p(0) = 2(0)^2 + 1 = 1 \implies (0, 1)$
+* At $x = 1$: $p(1) = 2(1)^2 + 1 = 3 \implies (1, 3)$
+* At $x = 2$: $p(2) = 2(2)^2 + 1 = 9 \implies (2, 9)$
 
-$$
-A \begin{pmatrix} b_1 & b_2 \end{pmatrix} = \begin{pmatrix} Ab_1 & Ab_2 \end{pmatrix}
-$$
-
----
-
-### Conclusion
-
-* **Matrix-vector products:** $Ab_1 = (-1, 2)^T$ and $Ab_2 = (2, 1)^T$.
-* **Matrix product:**
-
-$$
-AB = \begin{pmatrix} -1 & 2 \\\ 2 & 1 \end{pmatrix}
-$$
-
-* **Column property:** Because each column of $AB$ is formed by taking dot products of the rows of $A$ with the corresponding column of $B$, the $j$-th column of $AB$ is always equal to $Ab_j$.
+## Conclusion
+The polynomial passing through $(0, 1)$, $(1, 3)$, and $(2, 9)$ is $p(x) = 2x^2 + 1$ (with $a = 2$, $b = 0$, and $c = 1$).
