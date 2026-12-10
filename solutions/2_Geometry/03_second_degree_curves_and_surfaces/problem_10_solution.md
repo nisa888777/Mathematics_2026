@@ -81,7 +81,7 @@ $$x^2 - y^2 = c$$
 
 ### 4. Qualitative Sketches
 
-#### A. Bowl: $z = x^2 + y^2$ (Entirely in $z \ge 0$, Vertex at $(0, 0, 0)$)
+#### A. Bowl: $z = x^2 + y^2$ (Entirely in $z \ge 0$, Vertex at Origin)
 
 ```text
                        z
