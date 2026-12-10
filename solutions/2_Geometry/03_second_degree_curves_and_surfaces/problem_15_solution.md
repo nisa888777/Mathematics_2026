@@ -46,18 +46,19 @@ $$\frac{(x - 1)^2}{9} + \frac{(y + 2)^2}{4} = 1$$
 #### C. Qualitative Sketch of the Shifted Ellipse
 
 ```text
-               y
-               ^
-               |         (1, 0)
-               |           *
-               |        .-' '-.
-   (-2, -2)    |      .'       '.     (4, -2)
-   ---*--------+-----*----*------*------> x
-               |      '.  |  (1,-2)
-               |        '-.|.-'
-               |           *
-               |         (1, -4)
+                  y
+                  ^
+                  |             * (1, 0)  <-- top vertex touches x-axis (y = 0)
+  ----------------*----------.-' '-.---------------> x
+                  |        .'       '.
+     (-2, -2)     |   *---'----*----'---*  (4, -2)
+                  |        '.(1,-2).'
+                  |          '-.|.-'
+                  |             * (1, -4)
+                  |
 ```
+
+> **Axis placement check:** The horizontal $x$-axis ($y = 0$) passes above the center `(1, -2)` and above the horizontal vertices `(-2, -2)` and `(4, -2)`, touching the ellipse solely at its top vertical vertex `(1, 0)`.
 
 ---
 
@@ -78,45 +79,48 @@ $$\frac{x^2}{\left(\frac{\vert{}c\vert{}}{2}\right)^2} + \frac{y^2}{c^2} = 1$$
 
 $$a(c) = \frac{\vert{}c\vert{}}{2} \quad (\text{along } x), \qquad b(c) = \vert{}c\vert{} \quad (\text{along } y)$$
 
-  **Scale difference:** Since $b(c) = 2a(c)$, every elliptical cross-section has **twice the semiaxis along $y$ as along $x$** (elongated along the $y$-direction, with aspect ratio $2 : 1$ in $y$ vs. $x$). Both semiaxes grow linearly with $\vert{}c\vert{}$.
+  **Scale difference:** At any fixed nonzero height $z = c \neq 0$, we have $b(c) = 2a(c)$, so the semiaxis along $y$ is **twice** the semiaxis along $x$ (wider along $y$ by a factor of $2 : 1$). Both semiaxes grow linearly with $\vert{}c\vert{}$.
 
 * **Vertical cross-section $x = 0$ ($yz$-plane):**
   Substitute $x = 0$:
 
 $$y^2 = z^2 \implies y = z \quad \text{and} \quad y = -z$$
 
-  This gives **two intersecting straight lines** through $(0, 0, 0)$ in the $yz$-plane at slopes $\pm 1$ (angles $\pm 45^\circ$ from the $z$-axis).
+  This gives **two intersecting straight lines** through $(0, 0, 0)$ in the $yz$-plane at slopes $\pm 1$ (wider horizontal span $2\vert{}c\vert{}$ along $y$ at height $\vert{}c\vert{}$).
 
 * **Vertical cross-section $y = 0$ ($xz$-plane):**
   Substitute $y = 0$:
 
 $$4x^2 = z^2 \implies \vert{}z\vert{} = 2\vert{}x\vert{} \implies z = 2x \quad \text{and} \quad z = -2x$$
 
-  This gives **two intersecting straight lines** through $(0, 0, 0)$ in the $xz$-plane with steeper slopes $\pm 2$ (because the coefficient $4$ on $x^2$ compresses the horizontal scale along $x$ by a factor of $2$ relative to $y$).
+  This gives **two intersecting straight lines** through $(0, 0, 0)$ in the $xz$-plane with steeper slopes $\pm 2$ (narrower horizontal span $\vert{}c\vert{}$ along $x$ at height $\vert{}c\vert{}$, half the width of the $y$-span).
 
 #### B. Identification of the Surface
-Because horizontal slices $z = c$ ($c \neq 0$) are **ellipses** with semiaxes proportional to $\vert{}c\vert{}$ (shrinking to a point $(0, 0, 0)$ at $z = 0$) and vertical sections through the $z$-axis are **pairs of intersecting lines**, the surface is an **elliptic cone** with vertex at the origin $(0, 0, 0)$ and axis of symmetry along the **$z$-axis**, wider along $y$ than along $x$.
+Because horizontal slices $z = c$ ($c \neq 0$) are **ellipses** with semiaxes proportional to $\vert{}c\vert{}$ (shrinking to a point $(0, 0, 0)$ at $z = 0$) and vertical sections through the $z$-axis are **pairs of intersecting lines**, the surface is an **elliptic double cone** with vertex at the origin $(0, 0, 0)$ and axis of symmetry along the **$z$-axis**, with the $y$-semiaxis always twice the $x$-semiaxis at any fixed nonzero height.
 
 #### C. Qualitative Sketches of the Surface
 
 ```text
-   In yz-plane (x = 0, slope +-1)      In xz-plane (y = 0, slope +-2)
-               z                                   z
-               ^                                   ^
-               |   \           /                   |    \         /
-               |    \         /                    |     \       /
-               |     \       /                     |      \     /
-               +------\-----/---> y                +-------\---/---> x
-               |       \   /                       |        \ /
-               |        \ /                        |         X
-               |         X                         |        / \
-               |        / \                        |       /   \
-               |       /   \                       |      /     \
+   In yz-plane (x = 0, y-semiaxis = |c|)     In xz-plane (y = 0, x-semiaxis = |c|/2)
+                   z                                            z
+                   ^                                            ^
+    at z = c != 0: |  \               /                         |   \         /
+    y-span = 2|c| |   \             /  at z = c != 0:          |    \       /
+                   |    \           /   x-span = |c| (half of y)|     \     /
+   ----------------+-----\---------/----> y     ----------------+------\---/----> x
+                   |      \       /                             |       \ /
+                   |       \     /                              |        X
+                   |        \   /                               |       / \
+                   |         \ /                                |      /   \
+                   |          X                                 |     /     \
+                   |         / \                                |    /       \
 ```
+
+> **Cross-section scale note:** At a fixed height $z = c \neq 0$, the cross-section is an ellipse with $y$-semiaxis $b(c) = |c|$ and $x$-semiaxis $a(c) = \frac{|c|}{2}$, so $b(c) = 2a(c)$ (the $y$-semiaxis is twice the $x$-semiaxis).
 
 ---
 
 ## Conclusion
 
-* **First equation ($4x^2 + 9y^2 - 8x + 36y + 4 = 0$):** Canonical form is $\frac{(x - 1)^2}{9} + \frac{(y + 2)^2}{4} = 1$, an ellipse centered at $(1, -2)$ with semiaxes $a = 3$ (horizontal) and $b = 2$ (vertical), vertices at $(4, -2)$ and $(-2, -2)$, and co-vertices at $(1, 0)$ and $(1, -4)$.
-* **Second equation ($4x^2 + y^2 = z^2$):** Horizontal slices $z = c$ ($c \neq 0$) are ellipses $\frac{x^2}{(|c|/2)^2} + \frac{y^2}{c^2} = 1$ (twice as wide along $y$ as along $x$, and a single point at $z = 0$), while $x = 0$ gives $y = \pm z$ and $y = 0$ gives $z = \pm 2x$; this identifies an **elliptic cone** centered on the $z$-axis with vertex at $(0, 0, 0)$.
+* **First equation ($4x^2 + 9y^2 - 8x + 36y + 4 = 0$):** Canonical form is $\frac{(x - 1)^2}{9} + \frac{(y + 2)^2}{4} = 1$, an ellipse centered at $(1, -2)$ with semiaxes $a = 3$ (horizontal) and $b = 2$ (vertical), vertices at $(4, -2)$ and $(-2, -2)$, and co-vertices at $(1, 0)$ and $(1, -4)$, with the $x$-axis tangent to the top vertex $(1, 0)$.
+* **Second equation ($4x^2 + y^2 = z^2$):** Horizontal slices $z = c$ ($c \neq 0$) are ellipses $\frac{x^2}{(|c|/2)^2} + \frac{y^2}{c^2} = 1$ where the $y$-semiaxis is always twice the $x$-semiaxis ($b(c) = 2a(c)$), shrinking to a point at $z = 0$, while $x = 0$ gives $y = \pm z$ and $y = 0$ gives $z = \pm 2x$; this identifies an **elliptic double cone** centered on the $z$-axis with vertex at $(0, 0, 0)$.
