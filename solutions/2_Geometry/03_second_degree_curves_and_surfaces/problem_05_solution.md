@@ -10,70 +10,79 @@ find the intercepts with the $x$-axis, the asymptotes, and make a sketch. Explai
 ## Solution
 
 ### 1. Intercepts With the $x$-Axis
-Compare the given equation with the standard canonical equation of a horizontal hyperbola centered at $(0, 0)$:
+Compare the given equation with the canonical horizontal hyperbola centered at $(0, 0)$:
 
 $$\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$$
 
 Here $a^2 = 16 \implies a = 4$ and $b^2 = 9 \implies b = 3$.
 
-To find the $x$-intercepts (the vertices of the hyperbola), set $y = 0$:
+To find the $x$-intercepts, set $y = 0$:
 
-$$\frac{x^2}{16} - \frac{0^2}{9} = 1 \implies \frac{x^2}{16} = 1 \implies x^2 = 16 \implies x = \pm 4$$
+$$\frac{x^2}{16} - \frac{0^2}{9} = 1 \implies x^2 = 16 \implies x = \pm 4$$
 
-* **$x$-intercepts (vertices):** **$(4, 0)$** and **$(-4, 0)$**.
-* **$y$-intercept check:** Setting $x = 0$ gives $-\frac{y^2}{9} = 1$, which has no real solution, so the curve does not intersect the $y$-axis and consists of two separate branches in the regions $x \le -4$ and $x \ge 4$.
+* **$x$-intercepts (vertices):** **$(-4, 0)$** and **$(4, 0)$**.
+* **Domain restriction:** Because $\frac{x^2}{16} = 1 + \frac{y^2}{9} \ge 1$, we have $x^2 \ge 16$, so the two branches lie strictly in the regions **$x \le -4$** (left branch) and **$x \ge 4$** (right branch), with no points in the strip $-4 < x < 4$ (and therefore no $y$-intercepts).
 
 ---
 
 ### 2. Equations of the Asymptotes
-Replacing the constant $1$ on the right-hand side with $0$ gives the degenerate pair of asymptote lines:
+Replace the constant $1$ on the right-hand side with $0$ (or apply $y = \pm\frac{b}{a}x$):
 
-$$\frac{x^2}{16} - \frac{y^2}{9} = 0 \iff \left(\frac{x}{4} - \frac{y}{3}\right)\left(\frac{x}{4} + \frac{y}{3}\right) = 0$$
+$$\frac{x^2}{16} - \frac{y^2}{9} = 0 \implies \frac{y^2}{9} = \frac{x^2}{16} \implies y^2 = \frac{9}{16}x^2$$
 
-Solving for $y$ yields the two **asymptotes**:
+Taking square roots gives the two asymptote lines passing through the center $(0, 0)$:
 
-$$y = \frac{3}{4}x \qquad \text{and} \qquad y = -\frac{3}{4}x$$
-
-> **Central box guide:** Both asymptotes are the extended diagonals of the central rectangle bounded by $x = \pm 4$ and $y = \pm 3$.
+$$y = \frac{3}{4}x \quad \text{and} \quad y = -\frac{3}{4}x$$
 
 ---
 
-### 3. Why the Asymptotes Describe Behavior Far From the Center
-Solve the hyperbola equation explicitly for $y$ in terms of $x$ (for $\vert{}x\vert{} \ge 4$):
+### 3. Why the Asymptotes Describe the Behavior Far From the Center
+Solve $\frac{x^2}{16} - \frac{y^2}{9} = 1$ explicitly for $y$ when $\vert{}x\vert{} \ge 4$:
 
-$$\frac{y^2}{9} = \frac{x^2}{16} - 1 \implies y = \pm \frac{3}{4}\sqrt{x^2 - 16} = \pm \frac{3}{4}\vert{}x\vert{}\sqrt{1 - \frac{16}{x^2}}$$
+$$\frac{y^2}{9} = \frac{x^2}{16} - 1 = \frac{x^2}{16}\left(1 - \frac{16}{x^2}\right)$$
 
-As the point moves **far from the center** ($\vert{}x\vert{} \to \infty$):
+$$y = \pm\frac{3}{4}\vert{}x\vert{}\sqrt{1 - \frac{16}{x^2}}$$
 
-1. **Vanishing constant term:** In $\frac{x^2}{16} - \frac{y^2}{9} = 1$, the terms $\frac{x^2}{16}$ and $\frac{y^2}{9}$ grow arbitrarily large, while the constant $1$ becomes negligible in comparison, so $\frac{x^2}{16} - \frac{y^2}{9} \approx 0$.
-2. **Convergence of the vertical gap:** Since $\frac{16}{x^2} \to 0$ as $\vert{}x\vert{} \to \infty$, we have $\sqrt{1 - \frac{16}{x^2}} \to 1$. Even more precisely, the vertical distance between a branch of the hyperbola and its corresponding asymptote is:
+As $\vert{}x\vert{} \to \infty$ (far from the center $(0, 0)$):
+1. The ratio $\frac{16}{x^2} \to 0$, so $\sqrt{1 - \frac{16}{x^2}} \to 1$.
+2. Even more precisely, taking the difference between the curve and the line $y = \pm\frac{3}{4}x$ in the first quadrant ($x \ge 4$, $y \ge 0$):
 
-$$\left\vert{}\frac{3}{4}\vert{}x\vert{} - \frac{3}{4}\sqrt{x^2 - 16}\right\vert{} = \frac{3}{4}\left(\vert{}x\vert{} - \sqrt{x^2 - 16}\right) = \frac{3}{4} \cdot \frac{16}{\vert{}x\vert{} + \sqrt{x^2 - 16}} = \frac{12}{\vert{}x\vert{} + \sqrt{x^2 - 16}} \xrightarrow{\vert{}x\vert{} \to \infty} 0$$
+$$\frac{3}{4}x - y = \frac{3}{4}\left(x - \sqrt{x^2 - 16}\right) = \frac{3}{4}\cdot\frac{16}{x + \sqrt{x^2 - 16}} = \frac{12}{x + \sqrt{x^2 - 16}} \xrightarrow{x \to \infty} 0$$
 
-Because this vertical separation shrinks to $0$ like $\frac{6}{\vert{}x\vert{}}$, the hyperbola approaches the straight lines $y = \pm\frac{3}{4}x$ arbitrarily closely at large distances from the origin.
+Thus, the vertical distance between the hyperbola branches and the straight lines $y = \pm\frac{3}{4}x$ shrinks to $0$ as $\vert{}x\vert{} \to \infty$, meaning the hyperbola approaches its asymptotes arbitrarily closely far from the origin (while always remaining strictly inside the wedge $\vert{}y\vert{} < \frac{3}{4}\vert{}x\vert{}$).
 
 ---
 
-### 4. Sketch
-The two branches start vertically at the vertices $(-4, 0)$ and $(4, 0)$ and hug the dashed asymptotes $y = \pm\frac{3}{4}x$ as $\vert{}x\vert{}$ increases:
+### 4. Qualitative Sketch
 
 ```text
-               y
-         \     ^     /   y = (3/4)x
-          \    |    /
-           \   |   /
-    (-4, 0) \  |  / (4, 0)
-  -----------+---+-----------> x
-            /  |  \
-           /   |   \
-          /    |    \
-         /     |     \   y = -(3/4)x
+                           y
+         asymptote         ^         asymptote
+         y = -3x/4   \     |     /   y = 3x/4
+           \          \    |    /          /
+            '.         \   |   /         .'
+              \         \  |  /         /
+               '.        \ | /        .'
+       (-4, 0)   |        \|/        |   (4, 0)
+   -------*------+---------+---------+------*-------> x
+    left branch  |        /|\        |  right branch
+     (x <= -4)  /        / | \        \  (x >= 4)
+              .'        /  |  \        '.
+             /         /   |   \         \
+            .'        /    |    \        '.
+           /         /     |     \         \
 ```
+
+*(Note: The straight diagonal lines `\` and `/` meeting at `(0, 0)` are the asymptotes $y = \pm\frac{3}{4}x$, while the two outer curved arcs `.' | '.` passing through the vertices `(-4, 0)` and `(4, 0)` in $x \le -4$ and $x \ge 4$ are the hyperbola branches bending outward toward those asymptotes.)*
 
 ---
 
-## Conclusion
+## Summary Table
 
-* **$x$-intercepts (vertices):** $(-4, 0)$ and $(4, 0)$ (no $y$-intercepts).
-* **Asymptotes:** $y = \frac{3}{4}x$ and $y = -\frac{3}{4}x$.
-* **Far-field behavior:** Far from the origin ($|x| \to \infty$), the constant $1$ in $\frac{x^2}{16} - \frac{y^2}{9} = 1$ becomes negligible relative to $\frac{x^2}{16}$ and $\frac{y^2}{9}$, and the vertical distance $\frac{12}{|x| + \sqrt{x^2 - 16}}$ to the lines $y = \pm\frac{3}{4}x$ approaches $0$.
+| Feature | Value / Description |
+| :--- | :--- |
+| **Center** | $(0, 0)$ |
+| **Semiaxes** | $a = 4$ (transverse, along $x$), $b = 3$ (conjugate, along $y$) |
+| **$x$-intercepts (vertices)** | $(-4, 0)$ and $(4, 0)$ |
+| **Regions of branches** | $x \le -4$ (left branch) and $x \ge 4$ (right branch) |
+| **Asymptotes** | $y = \frac{3}{4}x$ and $y = -\frac{3}{4}x$ |
