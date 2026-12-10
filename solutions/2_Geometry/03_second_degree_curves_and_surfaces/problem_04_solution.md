@@ -31,7 +31,7 @@ Thus, the two symmetric points on the parabola at $x = 3$ are:
 
 $$(3, 6) \quad \text{and} \quad (3, -6)$$
 
-*(Additional check at $x = 0$: vertex $(0, 0)$; at $x = \frac{3}{4}$: $(0.75, \pm 3)$.)*
+> **Additional check:** At $x = 0$ we recover the vertex $(0, 0)$, and at $x = \frac{3}{4}$ we get $(0.75, \pm 3)$.
 
 ---
 
